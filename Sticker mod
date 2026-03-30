@@ -1,0 +1,26 @@
+           my_string = "Hello, World!"
+          print(my_string)
+       print(my_string[0])
+     print(my_string[7])
+   print(my_string[0:5])
+     new_string = my_string "Welcome!"
+       print(new_string)
+         my_list = [1,2,3,4,5]
+         print(my_list) [1,2,3,4,5,]
+           print(my_list)
+            my_list.append(6)
+                 print(my_list)
+              my_list.remove(3)
+                     print(my_list)
+               print(my_list[0])
+                    print(my_list[-1]
+           my_list[0] = 10
+          print(my_list)
+        my_tuple = (1,2,3,4,5)
+         print(my_tuple)
+          print(my_tuple[0])
+          print(my_tuple[-1])
+      print(my_tuple[1:4])
+      new_tuple = my_tuple + (6,7,8)
+        print(new_tuple)
+         
